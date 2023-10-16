@@ -1,4 +1,4 @@
-import HeaderImage from '../../assets/hh.png';
+import HeaderImage from '../../assets/hj.png';
 import data from './data';
 import './header.css'
 import React from 'react'

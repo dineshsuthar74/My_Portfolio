@@ -17,7 +17,7 @@ header {
 .header__profile {
     width: 18rem;
     height: 22rem;
-    border-radius: 9rem 9rem 2rem 2rem;
+    /* border-radius: 9rem 9rem 2rem 2rem; */
     overflow: hidden;
     margin-bottom: 1.5rem;
 }
@@ -93,4 +93,9 @@ header {
     .header__socials {
         display: none;
     }
+}
+@media screen and (max-width: 376px) {
+.header__profile img{
+    margin-top: 2.2rem;
+   }
 }

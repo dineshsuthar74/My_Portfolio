@@ -29,7 +29,7 @@ const About = () => {
                     }
             </div>
             <p>
-            I am a highly skilled and versatile software engineer who has expertise in both front-end and back-end development (Fullstack Developer). strong understanding of web development.
+            I am a highly skilled and versatile software engineer who has expertise in both front-end and Java. strong understanding of web development.
             </p>
             <p>
             Technologies such as HTML, CSS, JavaScript, BootStrap, Tailwind CSS and frameworks like ReactJs, and NodeJs. With their ability to work on both the client and server side of an application, I am able to design, develop and maintain complete web applications.

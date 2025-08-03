@@ -12,8 +12,8 @@ export const links =[
 ]
 export const socials =
 [
-    {id: 1, link: 'https://www.linkedin.com/in/sachin-kumawat-946269212/' , icon : <FaLinkedinIn/>},
-    {id: 2, link: 'https://www.instagram.com/itx_sachin04/?igshid=NzZlODBkYWE4Ng%3D%3D' , icon : <AiOutlineInstagram/>},
-    {id: 3, link: 'https://github.com/kmwtsachin04' , icon : <AiOutlineGithub/>},
-    {id: 4, link: 'https://twitter.com/i/flow/login?redirect_after_login=%2Fitx_sachin04' , icon : <FaXTwitter/>}
+    {id: 1, link: 'https://www.linkedin.com/in/dinesh-suthar-665060294?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' , icon : <FaLinkedinIn/>},
+    {id: 2, link: 'https://www.instagram.com/dinesh_suthar749?igsh=MTgzdzV0bWs3enBicQ==' , icon : <AiOutlineInstagram/>},
+    {id: 3, link: 'https://github.com/dineshsuthar74' , icon : <AiOutlineGithub/>},
+    {id: 4, link: 'https://x.com/DineshSuthar749?t=e91V-KwOZci0P_lem8yZ4A&s=09' , icon : <FaXTwitter/>}
 ]

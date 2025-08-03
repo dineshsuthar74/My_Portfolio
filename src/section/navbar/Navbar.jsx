@@ -1,4 +1,4 @@
-import Logo from '../../assets/ss.png'
+import Logo from '../../assets/ss.jpg'
 import data from './data';
 import {IoIosColorPalette} from 'react-icons/io'
 import './navbar.css'
@@ -8,7 +8,7 @@ const Navbar = () => {
   const {showModalHandler} = useModalContext();
   return (
    <nav >
-    <div className="container nav__container">
+          <div className="container nav__container">
       <a href="index.html" className='nav__logo'>
         <img src={Logo} alt="Logo" />
       </a>

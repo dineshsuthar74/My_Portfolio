@@ -53,6 +53,31 @@
 .about__right .btn {
     margin-top: 2.5rem;
 }
+.header__profile img {
+  width: 18rem  ;
+  height: 18rem ;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Center the profile container (optional but useful for layout) */
+.header__profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem auto;
+}
+
+/* 📱 Mobile View */
+@media screen and (max-width: 600px) {
+  .header__profile img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
 
 /* media 1024px */
 

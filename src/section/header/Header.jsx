@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import HeaderImage from '../../assets/hj.png';
+import HeaderImage from '../../assets/hj.jpg';
 import data from './data';
 import './header.css'
 import React from 'react'
@@ -13,11 +13,9 @@ const Header = () => {
   }, [])
 
   const [text] =  useTypewriter ({
-      words:['Fullstack Developer',
-              'Web Developer',
+      words:['Frontend Developer',
                'Coder',
-              'Backend Developer',
-            'Java with DSA'  ],
+            'Java'  ],
             loop:{},
             typeSpeed:180,
             delaySpeed:50
@@ -28,11 +26,11 @@ const Header = () => {
     <div className="header__profile" data-aos='fade-in'>
       <img src={HeaderImage} alt="Profile_Image" />
     </div>
-    <h3 data-aos='fade-up'>Sachin Kumawat</h3>
+    <h3 data-aos='fade-up'>Dinesh Suthar</h3>
     <br />
     <h6 data-aos='fade-up'>I am a <span className='role'>{text} </span><span className='role' ><Cursor cursorStyle="|"/></span></h6>
    
-    <p data-aos='fade-up'>I am a highly skilled and versatile software engineer who has expertise in both frontend and backend development (Fullstack Developer). I am able to design, develop and maintain complete web applications.</p>
+    <p data-aos='fade-up'>I am a highly skilled and versatile software engineer who has expertise in both frontend and Java. I am able to design, develop and maintain complete web applications.</p>
     <div className="header__cta" data-aos='fade-up'>
           <a href="#contact" className='btn primary'>Let's Talk</a>
           <a href="#portfolio" className='btn light'>My Work</a>

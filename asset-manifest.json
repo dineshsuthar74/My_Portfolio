@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/My_Portfolio/static/css/main.533c64b1.css",
+    "main.js": "/My_Portfolio/static/js/main.0ce9ffaa.js",
+    "static/media/avatar1.png": "/My_Portfolio/static/media/avatar1.8cd05a0920483235dbdf.png",
+    "static/media/cv.pdf": "/My_Portfolio/static/media/cv.a67c5825a3597fa95985.pdf",
+    "static/media/avatar4.jpg": "/My_Portfolio/static/media/avatar4.35730d994dd2ac88a1b5.jpg",
+    "static/media/avatar5.jpg": "/My_Portfolio/static/media/avatar5.47b60c395bff8506e15a.jpg",
+    "static/media/avatar3.png": "/My_Portfolio/static/media/avatar3.77bdb9f4cb7825eacf9f.png",
+    "static/media/avatar2.jpg": "/My_Portfolio/static/media/avatar2.3888b5302a3d7174c789.jpg",
+    "static/media/portfolio2.jpg": "/My_Portfolio/static/media/portfolio2.466c923756fa367954c5.jpg",
+    "static/media/portfolio1.jpg": "/My_Portfolio/static/media/portfolio1.9aef96b60973cc3624f7.jpg",
+    "static/media/portfolio4.jpg": "/My_Portfolio/static/media/portfolio4.a379c399839b68406739.jpg",
+    "static/media/portfolio3.jpg": "/My_Portfolio/static/media/portfolio3.8efd73b4e427c77b33e3.jpg",
+    "static/media/hj.jpg": "/My_Portfolio/static/media/hj.e0dddb615edebb63034b.jpg",
+    "static/media/ss.jpg": "/My_Portfolio/static/media/ss.e0dddb615edebb63034b.jpg",
+    "static/media/portfolio5.jpg": "/My_Portfolio/static/media/portfolio5.ee8fa3e5724b89acdf71.jpg",
+    "static/media/hhh.jpg": "/My_Portfolio/static/media/hhh.b5806e16dbe0cd756dcf.jpg",
+    "static/media/portfolio6.jpg": "/My_Portfolio/static/media/portfolio6.385ea93e171fe8e99a86.jpg",
+    "static/media/avatar7.jpg": "/My_Portfolio/static/media/avatar7.12a0fd837e803b6ce690.jpg",
+    "static/media/avatar6.jpg": "/My_Portfolio/static/media/avatar6.edcb650e9f4209602dcd.jpg",
+    "index.html": "/My_Portfolio/index.html",
+    "main.533c64b1.css.map": "/My_Portfolio/static/css/main.533c64b1.css.map",
+    "main.0ce9ffaa.js.map": "/My_Portfolio/static/js/main.0ce9ffaa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.533c64b1.css",
+    "static/js/main.0ce9ffaa.js"
+  ]
+}
